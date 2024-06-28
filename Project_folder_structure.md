@@ -1,5 +1,39 @@
 # Template for the folder organization of projects in the lab
 
+
+
+    <PROJECTNAME>
+    ├── data
+    │   ├── rawdata
+    │   │   └──<subjectID>..     
+    │   └── derivatives 
+    │       └──....
+    │   
+    ├── docs
+    │   ├── communications
+    │   │   └──...
+    │   ├── contracts 
+    │   │   └──..
+    │   ├── ethics
+    │   │   └──...
+    │   ├── litterature
+    │   │      
+    │   └── recruitment
+    │       └──[!] May contain Identifying information. 
+    │   
+    ├── code
+    │   ├── analysis
+    │   ├── task 
+    │   ├── ...
+    │   └──[!] This should be a clone to a Git repository 
+    │   └──[!] Whenever possible, use relative pathing to access
+    │
+    └── Misc 
+        └── utilities and/or unorganized stuff mostly for your own use. 
+
+
+
+
 ## code
 contains the analysis code, experiement task code, simulation
 
@@ -32,34 +66,3 @@ this is to share with the collaborators of the projects papers (to be saved like
 ## misc
 evertything that does not related to the upper categories
 
-
-
-
-    <PROJECTNAME>
-    ├── data
-    │   ├── rawdata
-    │   │   └──<subjectID>..     
-    │   └── derivatives 
-    │       └──....
-    │   
-    ├── docs
-    │   ├── communications
-    │   │   └──...
-    │   ├── contracts 
-    │   │   └──..
-    │   ├── ethics
-    │   │   └──...
-    │   ├── litterature
-    │   │      
-    │   └── recruitment
-    │       └──[!] May contain Identifying information. 
-    │   
-    ├── Code
-    │   ├── analysis
-    │   ├── task 
-    │   ├── ...
-    │   └──[!] This should be a clone to a Git repository 
-    │   └──[!] Whenever possible, use relative pathing to access
-    │
-    └── Misc 
-        └── utilities and/or unorganized stuff mostly for your own use. 
