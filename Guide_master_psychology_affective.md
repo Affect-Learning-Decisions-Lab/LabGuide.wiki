@@ -1,3 +1,5 @@
+# Guide for the research projects of master student in affective psychology
+
 ## Research contract
 
 The research contract needs to be discussed with the main supervisor and signed before the research starts. The research contract also needs to be updated regulary in case of changes. For instance, if the defense will need to be postponed of one semester the contract will need to be updated.
