@@ -2,7 +2,7 @@
 
 1. Select settings
 
-    Turn the `Compressor` and the `Electrovalves` on and set the olfactometer to `Air compressor`. Turn the `ISI air` on for the right nostril. The pressure should be set at 0.3 bar (cf. post-it note). Other studies use the olfactometer with different parameters, so it's important to check.  
+    Turn the `Compressor` and the `Electrovalves` on and set the olfactometer to `Air compressor`. Turn the `ISI air` on for the right nostril. The pressure should be set at the previously determined level (e.g., 0.3 bar for COMPEL). Other studies use the olfactometer with different parameters, so it's important to check.  
 
 2. Assemble the olfactometer
 
