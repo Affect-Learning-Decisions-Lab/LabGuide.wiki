@@ -8,16 +8,16 @@ The eye-tracker in the Visual Lab is an EyeLink 1000.
 
 1. Plug the power cord into the eye-tracker and turn the EyeLink computer (located under the desk under the blue computer) on.
 
-    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/camera_setup.jpeg" width="400">
+    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/visual_lab_camera_setup.jpeg" width="400">
 
-    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/eyelink_computer.jpg" width="400">  
+    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/visual_lab_eyelink_computer.jpg" width="400">  
 
 2. Check that the following options are selected on the `Camera setup` and `Set options`.  
    The mouse and keyboard that are connected to the EyeLink computer are identified with a sticker.  
 
-    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/camera_setup.jpeg" width="800">  
+    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/visual_lab_camera_setup.jpeg" width="800">  
 
-    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/set_options.jpeg" width="800"> 
+    <img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/visual_lab_set_options.jpeg" width="800"> 
 
 3. Once the participant is sitting on the chair in front of the eye-tracker, ajust the height of the chair so that the participant's forehead is positioned correctly on the forehead part. **Then**, adjust the chin holder. 
 
@@ -26,13 +26,13 @@ The eye-tracker in the Visual Lab is an EyeLink 1000.
 
 - Make sure that the eyetracker is positioned correctly on the stickers. **Do not move the eyetracker unless you are unable to get a good signal**.    
 
-<img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/stickers_position.jpeg" width="200">   
+<img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/visual_lab_stickers_position.jpeg" width="200">   
 
 - Adjust the **angle** of the eye-tracker so that the right eye is clearly visible. The left eye should be out of frame. Ideally, the eye-tracker should not be too angled. Don't worry if the nose is in the shot.  
 - Adjust the lens **focus** so that the eye is as focused as possible. Focusing on eyelashes is a good way to achieve this.    
 - Click on "**Auto Threshold**" for an automatic adjustment of pupil and corneal (= glint) thresholds. If needed, you can then adjust manually with the corresponding arrows.
 
-<img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/pupil_corneal.jpeg" width="200"> 
+<img src="https://github.com/Affect-Learning-Decisions-Lab/LabGuide/blob/main/media/eyetracking/visual_lab_pupil_corneal.jpeg" width="200"> 
 
 
 ### Calibration and validation
