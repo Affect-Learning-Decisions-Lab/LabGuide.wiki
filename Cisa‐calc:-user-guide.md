@@ -9,47 +9,51 @@
 To connect using SSH:
 
 ```bash
+# Replace <username> by your username
 ssh <username>@cisa-calc.unige.ch # For cisa-calc
 ssh <username>@cisa-calc2.unige.ch # For cisa-calc2
 ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
-```  
+```   
 
-On first login you'll get a message like
 
-```
-The authenticity of host 'cisa-calc2.unige.ch (10.25.96.177)' can't be established.
-ED25519 key fingerprint is SHA256:oPamsljRMAyWfPi2u/AlfDTztBynKP7Thm3Q8ocXAr0.
-This key is not known by any other names.
-Are you sure you want to continue connecting (yes/no/[fingerprint])?
-```
-
-this is normal, continue with `yes`.
+> [!NOTE]
+> When logging in for the first time, you may get the following message:
+>```
+>The authenticity of host 'cisa-calc2.unige.ch (10.25.96.177)' can't be established.
+>ED25519 key fingerprint is SHA256:oPamsljRMAyWfPi2u/AlfDTztBynKP7Thm3Q8ocXAr0.
+>This key is not known by any other names.
+>Are you sure you want to continue connecting (yes/no/[fingerprint])?
+>```
+> This is normal, continue with `yes`.
 
 
 ### SSHFS
 
-#### Mac
-- install [macfuse](https://github.com/osxfuse/osxfuse/releases/) and [sshfs](https://github.com/osxfuse/sshfs/releases/)
-- create empty mountpoint (or whatever you want to call it): 
+#### macOS
+1. Install [macfuse](https://github.com/osxfuse/osxfuse/releases/) and [sshfs](https://github.com/osxfuse/sshfs/releases/)
+2. Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like): 
 
-```bash
-cd /Users/lavinia
-mkdir mountpoint
-```
+    ```bash
+    cd /Users/<username>
+    mkdir mountpoint # Or however you want to name the directory
+    ```
 
-Mount
+3. Mount
 
-```bash
-sshfs -o defer_permissions lavinia@cisa-calc2.unige.ch:/mnt/ccshare/COMPEL/ /Users/lavinia/mountpoint/
-```
+    ```bash
+    # To mount the remote directory /mnt/ccshare/COMPEL/ on your local /Users/<username>/mountpoint/:
+    sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/ccshare/COMPEL/ /Users/<username>/mountpoint/
+    ```
+    > [!NOTE]
+    > The `-o defer_permissions` flag is necessary to prevent permission issues
 
-The `-o defer_permissions` is necessary to prevent permission issues
+4. Unmount
 
-Unmount
+    ```bash
+    umount /Users/<username>/mountpoint/
+    ```
 
-```bash
-umount /Users/lavinia/mountpoint/
-```
+### Change your password
 
 ### Set up SSH key to log in to cisa-calc
 
