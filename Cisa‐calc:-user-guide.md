@@ -1,6 +1,6 @@
 # Before starting
 
-# Setting up access to cisa-calc
+# Accessing cisa-calc
 
 ## macOS/Linux
 
@@ -44,8 +44,8 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
     # To mount the remote directory /mnt/ccshare/COMPEL/ on your local /Users/<username>/mountpoint/:
     sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/ccshare/COMPEL/ /Users/<username>/mountpoint/
     ```
-    > [!NOTE]
-    > The `-o defer_permissions` flag is necessary to prevent permission issues
+> [!NOTE]
+> The `-o defer_permissions` flag is necessary to prevent permission issues
 
 4. Unmount
 
@@ -53,47 +53,52 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
     umount /Users/<username>/mountpoint/
     ```
 
-### Change your password
+### Windows
 
-### Set up SSH key to log in to cisa-calc
+1. Install sshfs-win-manager (user interface) https://github.com/evsar3/sshfs-win-manager (install binary and dependencies: sshfs-win)
+2. Setup sshfs-win-manager: create a connection to cisa calc IP/HOST: cisa-calc3.unige.ch port 22 Path: /mnt/ccshare/yourfolder (to mount ccshare)
+3. Advanced setting for the connection : *Start up on connect [ON]* - *Try to reconnect [On]*
+4. Settings for sshfs-win-manager: *Start up with windows [ON]*
 
-Is more secure and doesn't require you to enter your password every time you connect through SSH or SSHFS. 
+## Changing your password
 
-[Steps to create a RSA key pair:](https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/)
+## Optional: setting up an SSH key to log in to cisa-calc
 
-1. Create key pair
+Using an SSH key to log in to cisa-calc is more secure and will allow you to connect through SSH or SSHFS without having to enter your password every time. 
 
-    The following will create an RSA key pair on your local computer (laptop/desktop).
+[Steps to create an RSA key pair:](https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/)
+
+1. Create key pair  
+    The following will create an RSA key pair on your local computer (laptop/desktop):
 
     ```bash
     # If $HOME/.ssh does not already exist
-    mkdir -p $HOME/.ssh
-    chmod 0700 $HOME/.ssh
+    mkdir -p $HOME/.ssh # Create the directory
+    chmod 0700 $HOME/.ssh # Change permissions
 
     # Create key pair
     ssh-keygen -t rsa
     ```
 
-2. Install the public key in remote server
-
+2. Install the public key in remote server  
     ```bash
-    ssh-copy-id -i $HOME/.ssh/id_rsa.pub lavinia@cisa-calc.unige.ch
+    ssh-copy-id -i $HOME/.ssh/id_rsa.pub <username>@cisa-calc.unige.ch
     ```
 
     You will need to repeat this step for each cisa-calc node:
     ```bash
-    ssh-copy-id -i $HOME/.ssh/id_rsa.pub lavinia@cisa-calc2.unige.ch
-    ssh-copy-id -i $HOME/.ssh/id_rsa.pub lavinia@cisa-calc3.unige.ch
+    ssh-copy-id -i $HOME/.ssh/id_rsa.pub <username>@cisa-calc2.unige.ch
+    ssh-copy-id -i $HOME/.ssh/id_rsa.pub <username>@cisa-calc3.unige.ch
     ```
 
 3. Test it
     ```bash
-    ssh lavinia@cisa-calc.unige.ch
+    ssh <username>@cisa-calc.unige.ch
     ```
 
-    From now on, you should be able to connect (from the computer you executed step 1 on) to cisa-calc node without entering your password. You will have to repeat the whole procedure if you want to enable access from a different computer.
+    You should now be able to connect (from the computer you executed step 1 on) to cisa-calc without entering your password. You will have to repeat the whole procedure if you want to enable access from a different computer.
 
-### Optional:  
+## Optional: creating aliases 
 - macOS: select bash shell by default
 - make a `.bash_profile` in home folder (e.g., `/Users/lavinia`) for aliases (equivalent to `.bashrc` on Linux but Mac will only load `.bash_profile`)
 - strongly recommend making aliases for all the ssh/sshfs you regularly do, e.g.:
@@ -110,10 +115,3 @@ Is more secure and doesn't require you to enter your password every time you con
     alias compel='sshfs lavinia@cisa-calc3.unige.ch:/mnt/ccshare/COMPEL /home/lavinia/mountpoint'
     alias unmountfuse='fusermount -u /home/lavinia/mountpoint'
     ```
-
-
-## Setting up access to cisa-calc on a Windows as a mounted drive
-- install sshfs-win-manager (user interface) https://github.com/evsar3/sshfs-win-manager (install binary and dependencies: sshfs-win)
-- setup sshfs-win-manager: create a connection to cisa calc IP/HOST: cisa-calc3.unige.ch port 22 Path: /mnt/ccshare/yourfolder (to mount ccshare)
-- advanced setting for the connection : *Start up on connect [ON]* - *Try to reconnect [On]*
-- Settings for sshfs-win-manager: *Start up with windows [ON]*
