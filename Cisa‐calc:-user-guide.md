@@ -95,22 +95,54 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
     ssh <username>@cisa-calc.unige.ch
     ```
 
-    You should now be able to connect (from the computer you executed step 1 on) to cisa-calc without entering your password. Repeat the whole procedure if you want to enable access from a different computer.
+    You should now be able to connect (from the computer you executed steps 1 and 2 on) to cisa-calc without entering your password. Repeat the whole procedure if you want to enable access from a different computer.
 
 ## Optional: creating aliases 
-- macOS: select bash shell by default
-- make a `.bash_profile` in home folder (e.g., `/Users/lavinia`) for aliases (equivalent to `.bashrc` on Linux but Mac will only load `.bash_profile`)
-- strongly recommend making aliases for all the ssh/sshfs you regularly do, e.g.:
-    ```bash
-    # Connecting with ssh
-    alias cisa='ssh lavinia@cisa-calc.unige.ch'
-    alias cisa3='ssh lavinia@cisa-calc3.unige.ch'
 
-    # Mounting with sshfs
-    # Mac
-    alias compel='sshfs -o defer_permissions lavinia@cisa-calc3.unige.ch:/mnt/ccshare/COMPEL/ /Users/lavinia/mountpoint/'
-    alias unmountfuse='unmount /Users/lavinia/mountpoint'
-    # Linux
-    alias compel='sshfs lavinia@cisa-calc3.unige.ch:/mnt/ccshare/COMPEL /home/lavinia/mountpoint'
-    alias unmountfuse='fusermount -u /home/lavinia/mountpoint'
+Aliases can be thought of as shortcuts for complete commands: you can choose any string to act as a substitute for a full command, which is very convenient for commands you use often.
+
+### macOS
+
+> [!NOTE]
+> These instructions assume you are using a bash shell, which is no longer the default on macOS.
+
+1. Create a `.bash_profile` file in your home folder if it doesn't already exist. This is a configuration file for the shell.
+    ```bash
+
+    touch ~/.bash_profile
     ```
+
+2. Open `~/.bash_profile` with a text editor and insert any alias you would like with the following syntax:
+    ```bash
+    alias <my_alias>='<command_to_execute>'
+    ```
+
+    <details>
+
+    <summary>Examples of aliases you might want to create</summary>
+
+    #### Connecting with ssh
+    
+    ```bash
+    # Replace <username> with your username
+    alias cisa='ssh <username>@cisa-calc.unige.ch'
+    alias cisa2='ssh <username>@cisa-calc2.unige.ch'
+    alias cisa3='ssh <username>@cisa-calc3.unige.ch'
+    ```
+
+    #### Mounting with sshfs
+
+    ```bash
+    # Replace <variables> with whatever is appropriate
+    # macOS
+    alias <project>='sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
+    alias unmountfuse='unmount /Users/<username>/<mountpoint>/'
+    
+# Linux
+    alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
+    alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
+    ```
+
+</details>
+
+
