@@ -138,7 +138,7 @@ Aliases can be thought of as shortcuts for complete commands: you can choose any
     alias <project>='sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
     alias unmountfuse='unmount /Users/<username>/<mountpoint>/'
     
-# Linux
+    # Linux
     alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
     alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
     ```
