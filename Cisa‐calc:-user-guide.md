@@ -104,7 +104,7 @@ Aliases can be thought of as shortcuts for complete commands: you can choose any
 
 <details>
 
-<summary>Examples of aliases you might want to create</summary>
+<summary>Examples of aliases you might want to use</summary>
 
 #### Connecting with ssh
     
@@ -183,3 +183,7 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 month" +%Y-%m-%d) --f
     alias <my_alias>='<command_to_execute>'
     ```
 
+3. For changes in the `~/.bash_profile` to take effect, either open a new terminal or source the new configuration file:
+    ```bash
+    source ~/.bash_profile
+    ```
