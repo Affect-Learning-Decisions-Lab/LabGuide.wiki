@@ -62,7 +62,7 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
 
 ## Changing your password
 
-## Optional: setting up an SSH key to log in to cisa-calc
+## Optional: setting up an SSH key
 
 Using an SSH key to log in to cisa-calc is more secure and will allow you to connect through SSH or SSHFS without having to enter your password every time. 
 
