@@ -84,7 +84,7 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
     ssh-copy-id -i $HOME/.ssh/id_rsa.pub <username>@cisa-calc.unige.ch
     ```
 
-    You will need to repeat this step for each cisa-calc node:
+    Repeat this step for each cisa-calc node:
     ```bash
     ssh-copy-id -i $HOME/.ssh/id_rsa.pub <username>@cisa-calc2.unige.ch
     ssh-copy-id -i $HOME/.ssh/id_rsa.pub <username>@cisa-calc3.unige.ch
@@ -95,7 +95,7 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
     ssh <username>@cisa-calc.unige.ch
     ```
 
-    You should now be able to connect (from the computer you executed step 1 on) to cisa-calc without entering your password. You will have to repeat the whole procedure if you want to enable access from a different computer.
+    You should now be able to connect (from the computer you executed step 1 on) to cisa-calc without entering your password. Repeat the whole procedure if you want to enable access from a different computer.
 
 ## Optional: creating aliases 
 - macOS: select bash shell by default
