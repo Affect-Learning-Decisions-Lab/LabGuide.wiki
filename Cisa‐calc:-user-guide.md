@@ -18,16 +18,45 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
 
 > [!NOTE]
 > When logging in for the first time, you may get the following message:
+><details>
+><summary>
+> Click to show message
+></summary>
+>
 >```
 >The authenticity of host 'cisa-calc2.unige.ch (10.25.96.177)' can't be established.
 >ED25519 key fingerprint is SHA256:oPamsljRMAyWfPi2u/AlfDTztBynKP7Thm3Q8ocXAr0.
 >This key is not known by any other names.
 >Are you sure you want to continue connecting (yes/no/[fingerprint])?
 >```
+></details>
+>
 > This is normal, continue with `yes`.
 
 
 ### SSHFS
+
+#### Linux
+1. Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like): 
+
+    ```bash
+    cd /home/<username>
+    mkdir mountpoint # Or however you want to name the directory
+    ```
+
+3. Mount
+
+    ```bash
+    # To mount the remote directory /mnt/ccshare/<project>/ on your local /home/<username>/mountpoint/:
+    sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /home/<username>/mountpoint/
+    ```
+
+4. Unmount
+
+    ```bash
+    fusermount -u /home/<username>/<mountpoint>
+    ```
+
 
 #### macOS
 1. Install [macfuse](https://github.com/osxfuse/osxfuse/releases/) and [sshfs](https://github.com/osxfuse/sshfs/releases/)
@@ -124,7 +153,7 @@ alias <project>='sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/
 alias unmountfuse='unmount /Users/<username>/<mountpoint>/'
     
 # Linux
-alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
+alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /home/<username>/<mountpoint>/'
 alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
 ```
     
