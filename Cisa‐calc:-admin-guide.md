@@ -5,7 +5,7 @@
 ## Monitor file space usage
 
 ```bash
-# Overview of all space usage on filesystem as a whole
+# Overview of space usage on filesystem as a whole
 df -h
 
 # Disk usage of specific directory
