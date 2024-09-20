@@ -102,57 +102,57 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
 Aliases can be thought of as shortcuts for complete commands: you can choose any string to act as a substitute for a full command, which is very convenient for commands you use often.
 
 
-    <details>
+<details>
 
-    <summary>Examples of aliases you might want to create</summary>
+<summary>Examples of aliases you might want to create</summary>
 
-    #### Connecting with ssh
+#### Connecting with ssh
     
-    ```bash
-    # Replace <username> with your username
-    alias cisa='ssh <username>@cisa-calc.unige.ch'
-    alias cisa2='ssh <username>@cisa-calc2.unige.ch'
-    alias cisa3='ssh <username>@cisa-calc3.unige.ch'
-    ```
+```bash
+# Replace <username> with your username
+alias cisa='ssh <username>@cisa-calc.unige.ch'
+alias cisa2='ssh <username>@cisa-calc2.unige.ch'
+alias cisa3='ssh <username>@cisa-calc3.unige.ch'
+```
 
-    #### Mounting with sshfs
+#### Mounting with sshfs
 
-    ```bash
-    # Replace <variables> with whatever is appropriate
-    # macOS
-    alias <project>='sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
-    alias unmountfuse='unmount /Users/<username>/<mountpoint>/'
+```bash
+# Replace <variables> with whatever is appropriate
+# macOS
+alias <project>='sshfs -o defer_permissions <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
+alias unmountfuse='unmount /Users/<username>/<mountpoint>/'
     
-    # Linux
-    alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
-    alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
-    ```
+# Linux
+alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /Users/<username>/<mountpoint>/'
+alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
+```
     
-    #### Miscellaneous
-    ```bash
-    alias cd.='cd ..'
-    alias cd..='cd ../../'
-    alias cd...='cd ../../../'
-    alias cd.4='cd ../../../../'
-    alias cd.5='cd ../../../../../'
-    alias hist='history'
-    alias lsl='ls -lh'
-    alias lsa='ls -lha'    
-    ```
+#### Miscellaneous
+```bash
+alias cd.='cd ..'
+alias cd..='cd ../../'
+alias cd...='cd ../../../'
+alias cd.4='cd ../../../../'
+alias cd.5='cd ../../../../../'
+alias hist='history'
+alias lsl='ls -lh'
+alias lsa='ls -lha'    
+```
 
-    #### Slurm
-    ```bash
-    # Detailed sinfo
-    alias si="sinfo -o '%8P %10n %.11T %.4c %.8z %.6m %12G %10l %10L %10O %20E' -S '-P'"
-    # Better squeue
-    alias sq="squeue --format='%.12i %22j %8u %8T %.7M %.13l %6D %20R %C %m'"
-    # Better squeue on your jobs only
-    alias squ="sq -u `id -un`"
-    # Node usage info
-    alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 month" +%Y-%m-%d) --format=User,JobID,Jobname,partition,state,exitcode,time,start,end,elapsed,MaxRss,MaxVMSize,nnodes,ncpus,nodelist'
-    ```
+#### Slurm
+```bash
+# Detailed sinfo
+alias si="sinfo -o '%8P %10n %.11T %.4c %.8z %.6m %12G %10l %10L %10O %20E' -S '-P'"
+# Better squeue
+alias sq="squeue --format='%.12i %22j %8u %8T %.7M %.13l %6D %20R %C %m'"
+# Better squeue on your jobs only
+alias squ="sq -u `id -un`"
+# Node usage info
+alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 month" +%Y-%m-%d) --format=User,JobID,Jobname,partition,state,exitcode,time,start,end,elapsed,MaxRss,MaxVMSize,nnodes,ncpus,nodelist'
+```
 
-    </details>
+</details>
 
 
 ### Linux
