@@ -216,3 +216,6 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 month" +%Y-%m-%d) --f
     ```bash
     source ~/.bash_profile
     ```
+
+# Conda
+
