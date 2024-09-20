@@ -101,21 +101,6 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
 
 Aliases can be thought of as shortcuts for complete commands: you can choose any string to act as a substitute for a full command, which is very convenient for commands you use often.
 
-### macOS
-
-> [!NOTE]
-> These instructions assume you are using a bash shell, which is no longer the default on macOS.
-
-1. Create a `.bash_profile` file in your home folder if it doesn't already exist. This is a configuration file for the shell.
-    ```bash
-
-    touch ~/.bash_profile
-    ```
-
-2. Open `~/.bash_profile` with a text editor and insert any alias you would like with the following syntax:
-    ```bash
-    alias <my_alias>='<command_to_execute>'
-    ```
 
     <details>
 
@@ -167,6 +152,34 @@ Aliases can be thought of as shortcuts for complete commands: you can choose any
     alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 month" +%Y-%m-%d) --format=User,JobID,Jobname,partition,state,exitcode,time,start,end,elapsed,MaxRss,MaxVMSize,nnodes,ncpus,nodelist'
     ```
 
-</details>
+    </details>
 
+
+### Linux
+
+1. Open `~/.bashrc` with a text editor and insert any alias you would like with the following syntax:
+    ```bash
+    alias <my_alias>='<command_to_execute>'
+    ```
+
+2. For changes in the `~/.bashrc` to take effect, either open a new terminal or source the new configuration file:
+    ```bash
+    source ~/.bashrc
+    ```
+
+### macOS
+
+> [!NOTE]
+> These instructions assume you are using a bash shell, which is no longer the default on macOS.
+
+1. Create a `.bash_profile` file in your home folder if it doesn't already exist. This is a configuration file for the shell.
+    ```bash
+
+    touch ~/.bash_profile
+    ```
+
+2. Open `~/.bash_profile` with a text editor and insert any alias you would like with the following syntax:
+    ```bash
+    alias <my_alias>='<command_to_execute>'
+    ```
 
