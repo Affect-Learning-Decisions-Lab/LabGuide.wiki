@@ -68,8 +68,7 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
 
 [Steps to create an RSA key pair:](https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/)
 
-1. Create key pair  
-    The following will create an RSA key pair on your local computer (laptop/desktop):
+1. Create RSA key pair on your local computer (laptop/desktop)
 
     ```bash
     # If $HOME/.ssh does not already exist
