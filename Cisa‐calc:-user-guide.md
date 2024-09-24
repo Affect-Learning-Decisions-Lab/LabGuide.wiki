@@ -178,7 +178,7 @@ alias sq="squeue --format='%.12i %22j %8u %8T %.7M %.13l %6D %20R %C %m'"
 # Better squeue on your jobs only
 alias squ="sq -u `id -un`"
 # Node usage info
-alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 month" +%Y-%m-%d) --format=User,JobID,Jobname,partition,state,exitcode,time,start,end,elapsed,MaxRss,MaxVMSize,nnodes,ncpus,nodelist'
+alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --format=User,JobID,Jobname,partition,state,exitcode,time,start,end,elapsed,MaxRss,MaxVMSize,nnodes,ncpus,nodelist'
 ```
 
 </details>
