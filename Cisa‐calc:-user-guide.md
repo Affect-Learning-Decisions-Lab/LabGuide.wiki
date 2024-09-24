@@ -219,3 +219,26 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --fo
 
 # Conda
 
+1. To use conda, you must be in the `anaconda3` group. To check whether you are in the group, type:
+
+```bash
+groups
+```
+
+If `anaconda3` doesn't appear in the list, contact an admin.
+
+2. Once you are in the `anaconda3` group, you will have to initiate conda **once** on **each** server you intend to use conda on:
+
+```bash
+source /opt/anaconda3/bin/activate 
+conda init
+source ~/.bashrc
+```
+
+You are now ready to use conda!
+
+
+> [!WARNING]  
+> Keep in mind that environments are shared among all cisa-calc users. Feel free to use any environment, but please do not modify others' environments. Instead, clone the environment (`conda create --name myclone --clone myenv`) and modify your copy.
+
+## 
