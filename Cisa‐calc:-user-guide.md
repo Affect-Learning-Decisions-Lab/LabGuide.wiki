@@ -2,9 +2,9 @@
 
 # Accessing cisa-calc
 
-## macOS/Linux
+## SSH
 
-### SSH
+### macOS/Linux
 
 To connect using SSH:
 
@@ -34,9 +34,9 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
 > This is normal, continue with `yes`.
 
 
-### SSHFS
+## SSHFS
 
-#### Linux
+### Linux
 1. Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like): 
 
     ```bash
@@ -58,7 +58,7 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
     ```
 
 
-#### macOS
+### macOS
 1. Install [macfuse](https://github.com/osxfuse/osxfuse/releases/) and [sshfs](https://github.com/osxfuse/sshfs/releases/)
 2. Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like): 
 
