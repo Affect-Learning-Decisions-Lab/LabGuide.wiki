@@ -27,3 +27,24 @@ sudo du -sh ./*
     ```bash
     sudo find /var/log -mtime +730 -exec rm -rf {} \
     ```
+
+# Creating new users
+
+1. Create users on each of the servers in the same order
+    ```bash
+    sudo adduser <user>
+    sudo passwd <user> thisisatemporarypassword
+    ```
+
+2. Create a home folder with `drwx------` permissions for each user
+    ```bash
+    sudo mkdir /mnt/ccshare/<user>
+    sudo chown <user>:<user> /mnt/ccshare/<user>
+    chmod 775 /mnt/ccshare/<user>
+    ```
+
+3. Create a symlink to the shared partition in the home folder of each user in each server
+    ```bash
+     sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare # For cisa-calc2
+     sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare # For cisa-calc
+    ```
