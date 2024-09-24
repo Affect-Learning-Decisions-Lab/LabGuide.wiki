@@ -241,4 +241,3 @@ You are now ready to use conda!
 > [!WARNING]  
 > Keep in mind that environments are shared among all cisa-calc users. Feel free to use any environment, but please do not modify others' environments. Instead, clone the environment (`conda create --name myclone --clone myenv`) and modify your copy.
 
-## 
