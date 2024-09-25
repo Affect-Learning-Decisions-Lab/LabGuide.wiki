@@ -4,14 +4,18 @@
 
 ## Monitor file space usage
 
+Overview of space usage on filesystem as a whole:
 ```bash
-# Overview of space usage on filesystem as a whole
 df -h
+```
 
-# Disk usage of specific directory
+Disk usage of specific directory:
+```bash
 sudo du -sh /path/to/directory
+```
 
-# Disk usage of all files and directories in current directory
+Disk usage of all files and directories in current directory:
+```bash
 cd /mnt/ccshare/
 sudo du -sh ./*
 ```
