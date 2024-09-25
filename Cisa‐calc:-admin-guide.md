@@ -32,7 +32,15 @@ sudo du -sh ./*
     sudo find /var/log -mtime +730 -exec rm -rf {} \
     ```
 
-# Creating new users
+# Creating new users and groups
+
+> [!CAUTION]
+> Every user or group created on one server must also be created on all others. If several users/groups are created in one go, they must be created **IN THE SAME ORDER** on all servers in order to ensure that the numeric UID/GIDs are the same on all servers. If not, permissions for one user will apply to another and vice-versa.
+
+> [!IMPORTANT]  
+> Changing ownership of files/directories in the ccshare folder should be done from cisa-calc2, where ccshare is located at `/mnt/data/ccshare` (is this still the case?). Ownership preservation through cisa-calc is only guaranteed in the ccshare/ folders or in the link to it that I have put in everyone's home folder.
+
+## Users
 
 1. Create users on each of the servers in the same order
     ```bash
@@ -64,3 +72,7 @@ sudo du -sh ./*
     ```
 
     2. Repeat steps from cisa-calc3 (does this also need to be done for other combinations? e.g. from cisa-calc2 to cisa-calc?
+
+## Groups
+
+1. Create group folder in `/mnt/data/ccshare`
