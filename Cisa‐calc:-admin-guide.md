@@ -75,4 +75,25 @@ sudo du -sh ./*
 
 ## Groups
 
-1. Create group folder in `/mnt/data/ccshare`
+1. Create new group
+    ```bash
+    # Add new group compel
+    sudo groupadd <newgroup>
+
+    # Check GID is the same on all servers
+    getent group | grep <newgroup>
+    ```
+
+(2. Create group folder in `/mnt/data/ccshare`)?
+
+3. Add user to group
+    ```bash
+    # Add <user> to <group>
+    sudo usermod -aG <group> <user>
+
+    # Check if it worked
+    grep <group> /etc/group
+
+    # <user> can also check
+    groups # Will only work in a new session
+    ```
