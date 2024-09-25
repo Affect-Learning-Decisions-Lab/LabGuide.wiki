@@ -4,17 +4,17 @@
 
 ## Monitor file space usage
 
-Overview of space usage on filesystem as a whole:
+Overview of space usage on filesystem as a whole
 ```bash
 df -h
 ```
 
-Disk usage of specific directory:
+Disk usage of specific directory
 ```bash
 sudo du -sh /path/to/directory
 ```
 
-Disk usage of all files and directories in current directory:
+Disk usage of all files and directories in current directory
 ```bash
 cd /mnt/ccshare/
 sudo du -sh ./*
@@ -52,3 +52,15 @@ sudo du -sh ./*
      sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare # For cisa-calc2
      sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare # For cisa-calc
     ```
+
+4. Make sure users can write from one server to another  
+   1. From cisa-calc2:
+    ```bash
+    # Create RSA key pair
+    ssh-keygen -t rsa # Hit enter when prompted for passphrase if you do not want to use one
+
+    # Copy the public key to cisa-calc
+    ssh-copy-id cisa-calc # Is this sufficient or should it be the whole address?
+    ```
+
+    2. Repeat steps from cisa-calc3 (does this also need to be done for other combinations? e.g. from cisa-calc2 to cisa-calc?
