@@ -105,7 +105,7 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
     chmod 0700 $HOME/.ssh # Change permissions
 
     # Create key pair
-    ssh-keygen -t rsa
+    ssh-keygen -t rsa # Hit enter when prompted for passphrase if you do not want to use one
     ```
 
 2. Install the public key in remote server  
