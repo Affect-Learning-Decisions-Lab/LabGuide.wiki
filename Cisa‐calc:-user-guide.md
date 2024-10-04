@@ -241,3 +241,30 @@ You are now ready to use conda!
 > [!WARNING]  
 > Keep in mind that environments are shared among all cisa-calc users. Feel free to use any environment, but please do not modify others' environments. Instead, clone the environment (`conda create --name myclone --clone myenv`) and modify your copy.
 
+# Apptainer
+
+Apptainer is more convenient than Docker permission-wise and can run any Docker container.
+
+1. Find your container at [Docker Hub](https://hub.docker.com/)
+
+2. Pull the container
+    ```bash
+    apptainer pull docker://<author>/<container>:<version>
+    ```
+    
+    For example, to pull version `1.1.6` of [`heudiconv` by authors `nipy`](https://hub.docker.com/r/nipy/heudiconv) from Docker Hub:
+    
+    ```bash
+    apptainer pull docker://nipy/heudiconv:1.1.6
+    ```
+    
+    A `<container>_<version>.sif` file will be created where you executed the pull from; this is the container.
+
+> [!IMPORTANT]  
+> Always use the same version throughout a project! Pull the latest version when you start using the container, then stick with it.
+
+3. Check the container
+    ```bash
+    apptainer run <container>_<version>.sif --version
+    ```
+
