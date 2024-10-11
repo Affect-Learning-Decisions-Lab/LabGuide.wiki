@@ -1,10 +1,12 @@
-# Before starting
+# Cisa-calc: user guide
 
-# Accessing cisa-calc
+## Before starting
 
-## SSH
+## Accessing cisa-calc
 
-### macOS/Linux
+### SSH
+
+#### macOS/Linux
 
 To connect using SSH:
 
@@ -34,9 +36,9 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
 > This is normal, continue with `yes`.
 
 
-## SSHFS
+### SSHFS
 
-### Linux
+#### Linux
 1. Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like): 
 
     ```bash
@@ -58,7 +60,7 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
     ```
 
 
-### macOS
+#### macOS
 1. Install [macfuse](https://github.com/osxfuse/osxfuse/releases/) and [sshfs](https://github.com/osxfuse/sshfs/releases/)
 2. Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like): 
 
@@ -82,16 +84,16 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
     umount /Users/<username>/mountpoint/
     ```
 
-### Windows
+#### Windows
 
 1. Install sshfs-win-manager (user interface) https://github.com/evsar3/sshfs-win-manager (install binary and dependencies: sshfs-win)
 2. Setup sshfs-win-manager: create a connection to cisa calc IP/HOST: cisa-calc3.unige.ch port 22 Path: /mnt/ccshare/yourfolder (to mount ccshare)
 3. Advanced setting for the connection : *Start up on connect [ON]* - *Try to reconnect [On]*
 4. Settings for sshfs-win-manager: *Start up with windows [ON]*
 
-## Changing your password
+### Changing your password
 
-## Optional: setting up an SSH key
+### Optional: setting up an SSH key
 
 Using an SSH key to log in to cisa-calc is more secure and will allow you to connect through SSH or SSHFS without having to enter your password every time. 
 
@@ -126,7 +128,7 @@ Using an SSH key to log in to cisa-calc is more secure and will allow you to con
 
     You should now be able to connect (from the computer you executed steps 1 and 2 on) to cisa-calc without entering your password. Repeat the whole procedure if you want to enable access from a different computer.
 
-## Optional: creating aliases 
+### Optional: creating aliases 
 
 Aliases can be thought of as shortcuts for complete commands: you can choose any string to act as a substitute for a full command, which is very convenient for commands you use often.
 
@@ -135,7 +137,7 @@ Aliases can be thought of as shortcuts for complete commands: you can choose any
 
 <summary>Examples of aliases you might want to use</summary>
 
-#### Connecting with ssh
+##### Connecting with ssh
     
 ```bash
 # Replace <username> with your username
@@ -144,7 +146,7 @@ alias cisa2='ssh <username>@cisa-calc2.unige.ch'
 alias cisa3='ssh <username>@cisa-calc3.unige.ch'
 ```
 
-#### Mounting with sshfs
+##### Mounting with sshfs
 
 ```bash
 # Replace <variables> with whatever is appropriate
@@ -157,7 +159,7 @@ alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /h
 alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
 ```
     
-#### Miscellaneous
+##### Miscellaneous
 ```bash
 alias cd.='cd ..'
 alias cd..='cd ../../'
@@ -169,7 +171,7 @@ alias lsl='ls -lh'
 alias lsa='ls -lha'    
 ```
 
-#### Slurm
+##### Slurm
 ```bash
 # Detailed sinfo
 alias si="sinfo -o '%8P %10n %.11T %.4c %.8z %.6m %12G %10l %10L %10O %20E' -S '-P'"
@@ -184,7 +186,7 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --fo
 </details>
 
 
-### Linux
+#### Linux
 
 1. Open `~/.bashrc` with a text editor and insert any alias you would like with the following syntax:
     ```bash
@@ -196,7 +198,7 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --fo
     source ~/.bashrc
     ```
 
-### macOS
+#### macOS
 
 > [!NOTE]
 > These instructions assume you are using a bash shell, which is no longer the default on macOS.
@@ -217,7 +219,7 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --fo
     source ~/.bash_profile
     ```
 
-# Conda
+## Conda
 
 1. To use conda, you must be in the `anaconda3` group. To check whether you are in the group, type:
 
@@ -241,7 +243,7 @@ You are now ready to use conda!
 > [!WARNING]  
 > Keep in mind that environments are shared among all cisa-calc users. Feel free to use any environment, but please do not modify others' environments. Instead, clone the environment (`conda create --name myclone --clone myenv`) and modify your copy.
 
-# Apptainer
+## Apptainer
 
 Apptainer is more convenient than Docker permission-wise and can run any Docker container.
 
