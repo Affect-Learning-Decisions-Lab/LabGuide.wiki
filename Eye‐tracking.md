@@ -1,4 +1,4 @@
-# Setup
+# Eye-tracking
 
 ## Visual Lab
 
