@@ -59,8 +59,7 @@ sudo du -sh ./*
 
 3. Create a symlink to the shared partition in the home folder of each user in each server
     ```bash
-     sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare # For cisa-calc2
-     sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare # For cisa-calc
+     sudo ln -s /mnt/ccshare/<user> /home/<user>/ccshare
     ```
 
 4. Make sure users can write from one server to another  
