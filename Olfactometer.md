@@ -1,3 +1,5 @@
+# Olfactometer
+
 ## Visual Lab
 
 1. Select olfactometer settings
