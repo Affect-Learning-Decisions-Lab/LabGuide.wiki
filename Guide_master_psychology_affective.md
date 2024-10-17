@@ -13,6 +13,7 @@ After the first year an intermediate report needs to be written for the research
 Students have to present two times during the colloques: 
 * The first time at the end of the first year, the presentation will contain the same content than the intermediate report. 
 * The second time at the end of the second year (typically end of august), the presentation should be the defense. If the defense is planned outside the colloques, the student will still have to present during the colloques and provide an update of the status of their project.
+* Attention if the master is done over 3 years, the participantion at every colloque is compulsory.
 
 ## Important milestones
 
