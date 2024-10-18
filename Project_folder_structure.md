@@ -3,11 +3,19 @@
 
 
     <PROJECTNAME>
-    ├── data
-    │   ├── rawdata
-    │   │   └──<subjectID>..     
-    │   └── derivatives 
-    │       └──....
+    
+    ├── technical
+    │   ├── code
+    │   │   ├── analysis
+    │   │   ├── task 
+    │   │   ├── ...
+    │   │   ├── [!] This should be a clone to a Git repository 
+    │   │   └── [!] Whenever possible, use relative pathing to access
+    │   └── data
+    │       ├── rawdata
+    │           └──<subjectID>..     
+    │       └── derivatives 
+    │           └──....
     │   
     ├── docs
     │   ├── communications
@@ -21,12 +29,6 @@
     │   └── recruitment
     │       └──[!] May contain Identifying information. 
     │   
-    ├── code
-    │   ├── analysis
-    │   ├── task 
-    │   ├── ...
-    │   └──[!] This should be a clone to a Git repository 
-    │   └──[!] Whenever possible, use relative pathing to access
     │
     └── Misc 
         └── utilities and/or unorganized stuff mostly for your own use. 
@@ -34,16 +36,9 @@
 
 
 
-## code
-contains the analysis code, experiement task code, simulation
+## technical
+contains everything that relates to research, the analysis code, experiement task code, simulation, the source data (original data that have not been modified, files should be named and organized following the bids guideline), the derivative data (All data that have been transformed, all data file should follow the bids guidelines)
 
-## data
-
-### sourcedata
-original data that have not been modified, files should be named and organized following the bids guideline
-
-### derivatives 
-All data that have been transformed, all data file should follow the bids guidelines
 
 ## docs
 
