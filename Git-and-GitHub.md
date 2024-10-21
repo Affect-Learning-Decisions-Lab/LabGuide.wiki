@@ -15,6 +15,6 @@ Here are some more in-depth tutorials:
 
 - [2](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
-## Using Git with R
+## Using git with R
 
 A great resource that focuses on using Git/GitHub with R but contains lots of great advice generally: [Happy Git with R](https://happygitwithr.com/)
