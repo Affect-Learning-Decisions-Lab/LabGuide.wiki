@@ -40,7 +40,7 @@ sudo du -sh ./*
 > Every user or group created on one server must also be created on all others. If several users/groups are created in one go, they must be created **IN THE SAME ORDER** on all servers in order to ensure that the numeric UID/GIDs are the same on all servers. If not, permissions for one user will apply to another and vice-versa.
 
 > [!IMPORTANT]  
-> Changing ownership of files/directories in the ccshare folder should be done from cisa-calc2, where ccshare is located at `/mnt/data/ccshare` (is this still the case?). Ownership preservation through cisa-calc is only guaranteed in the ccshare/ folders or in the link to it that I have put in everyone's home folder.
+> Changing ownership of files/directories in the `ccshare` folder should be done from cisa-calc3, where ccshare is located at `/mnt/ccshare`. Ownership preservation through `cisa-calc` is only guaranteed in the `ccshare/` folders or in the link to it that is in everyone's home folder.
 
 ### Users
 
