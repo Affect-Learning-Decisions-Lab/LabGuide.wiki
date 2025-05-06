@@ -1,6 +1,6 @@
 # to be completed
 
-## Using juypter with MATLAB
+## Using jupyter with MATLAB
 
 ### after installing jupyter
 
