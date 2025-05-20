@@ -34,6 +34,12 @@ sudo du -sh ./*
     sudo find /var/log -mtime +730 -exec rm -rf {} \
     ```
 
+### Copy large directories
+
+```bash
+rsync -avhW --no-compress --progress /source/ /destination/
+```
+
 ## Creating new users and groups
 
 > [!CAUTION]
