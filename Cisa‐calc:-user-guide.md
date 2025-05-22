@@ -117,7 +117,7 @@ Note that these two mount points can be set up simultaneously
     ```
 
 > [!NOTE]
-> The mountpoint directory must be created outside of the Windows file system (i.e., i.e., avoid paths under `/mnt/c`, such as `/mnt/c/Users/username`) to prevent compatibility issues
+> The mountpoint directory must be created outside of the Windows file system (i.e., i.e., avoid paths under `/mnt/c`, such as `/mnt/c/Users/<username>`) to prevent compatibility issues
 
 2.  Change the mountpoint directory permissions
 
@@ -130,14 +130,14 @@ Note that these two mount points can be set up simultaneously
 3.  Mount
 
     ``` bash
-    # To mount the remote directory /mnt/ccshare/<project>/ on your local /home/<username>/mountpoint/:
-    sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /home/<username>/mountpoint/
+    # To mount the remote directory /mnt/ccshare/<project>/ on your local /mnt/<mountpoint>/:
+    sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /mnt/<mountpoint>/
     ```
 
 4.  Unmount
 
     ``` bash
-    fusermount -u /mnt/mountpoint
+    fusermount -u /mnt/<mountpoint>
     ```
 
 ### Changing your password
@@ -206,6 +206,11 @@ alias unmountfuse='unmount /Users/<username>/<mountpoint>/'
 # Linux
 alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /home/<username>/<mountpoint>/'
 alias unmountfuse='fusermount -u /home/<username>/<mountpoint>'
+
+# WSL
+alias <project>='sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /mnt/<mountpoint>/'
+alias unmountfuse='fusermount -u /mnt/<mountpoint>/'
+
 ```
     
 ##### Miscellaneous
@@ -235,7 +240,7 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --fo
 </details>
 
 
-#### Linux
+#### Linux & WSL
 
 1. Open `~/.bashrc` with a text editor and insert any alias you would like with the following syntax:
     ```bash
