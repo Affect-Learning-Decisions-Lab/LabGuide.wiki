@@ -2,6 +2,12 @@
 
 ## Before starting
 
+### Windows
+
+For Windows PCs, install Windows Subsystem for Linux (WSL), which is necessary to use Linux-based tools such as FSL and run standard Linux commands in the terminal (<https://fsl.fmrib.ox.ac.uk/fsl/docs/#/install/windows>)
+
+You can then use Visual Studio Code with the WSL terminal and follow the steps below to connect using SSH and SSHFS.
+
 ## Accessing cisa-calc
 
 ### SSH
@@ -86,10 +92,53 @@ ssh <username>@cisa-calc3.unige.ch # For cisa-calc3
 
 #### Windows
 
+On a Windows PC, two parallel SSHFS mount points will be necessary:
+
+-   Windows (local file system) to access files within Windows file explorer and Windows apps
+
+-   WSL to access files within Linux-based tools like FSL
+
+Note that these two mount points can be set up simultaneously
+
+##### Windows (local file system)
+
 1. Install sshfs-win-manager (user interface) https://github.com/evsar3/sshfs-win-manager (install binary and dependencies: sshfs-win)
 2. Setup sshfs-win-manager: create a connection to cisa calc IP/HOST: cisa-calc3.unige.ch port 22 Path: /mnt/ccshare/yourfolder (to mount ccshare)
 3. Advanced setting for the connection : *Start up on connect [ON]* - *Try to reconnect [On]*
 4. Settings for sshfs-win-manager: *Start up with windows [ON]*
+
+##### WSL
+
+1.  Create mountpoint (i.e., empty directory on which you will mount cisa-calc, named however you would like):
+
+    ``` bash
+    cd /mnt/
+    sudo mkdir mountpoint # Or however you want to name the directory
+    ```
+
+> [!NOTE]
+> The mountpoint directory must be created outside of the Windows file system (i.e., i.e., avoid paths under `/mnt/c`, such as `/mnt/c/Users/username`) to prevent compatibility issues
+
+2.  Change the mountpoint directory permissions
+
+    ``` bash
+    chown -R <username>:<username>/mnt/mountpoint #replace <username> by your WSL username
+    ```
+
+    Then the mount and unmount steps are identical to Linux
+
+3.  Mount
+
+    ``` bash
+    # To mount the remote directory /mnt/ccshare/<project>/ on your local /home/<username>/mountpoint/:
+    sshfs <username>@cisa-calc3.unige.ch:/mnt/ccshare/<project>/ /home/<username>/mountpoint/
+    ```
+
+4.  Unmount
+
+    ``` bash
+    fusermount -u /mnt/mountpoint
+    ```
 
 ### Changing your password
 
