@@ -273,6 +273,14 @@ alias jhistory='sacct -u ${USER} --starttime $(date -d "-1 week" +%Y-%m-%d) --fo
     source ~/.bash_profile
     ```
 
+## Slurm
+
+Monitor memory usage:
+
+```bash
+free -m
+```
+
 ## Conda
 
 1. To use conda, you must be in the `anaconda3` group. To check whether you are in the group, type:
