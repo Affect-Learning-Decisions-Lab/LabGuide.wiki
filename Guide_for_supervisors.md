@@ -6,9 +6,23 @@
 
 * Each member of the lab is expected to supervise a number master students dependent on their level of seniority. 
 
-# Typical timeline for master in psychology
+# Typical timeline for master in psychology (affective)
 
-* around august we propose the topics for 5 to 7 students, typically we take two students for one project. We propose projects that can be done within 2 years, that means that we have a clear idea of experimental design you want to run. We Don’t expect too much creative input from the students (the exception are students who approach you for a recherche libre, i.e., come with their own research idea at the beginning of the semester).
+* Around august we propose the topics for 5 to 7 students, typically we take two students for one project. We propose projects that can be done within 2 years, that means that we have a clear idea of experimental design you want to run. We Don’t expect too much creative input from the students (the exception are students who approach you for a recherche libre, i.e., come with their own research idea at the beginning of the semester).
+
+* When the semester starts we interview the best profiles for the proposed topic rapidly, if there is a fit between them and the research topic, then we assign them the topic. The orientation comitee needs to officially validate the attributions, once that is done we sign the research contracts and the master thesis officially starts. **The research contract** specifies the topic the responsibilities of the
+student and the deadline for submitting the first version of the thesis. This needs to be kept uptodate. 
+
+* During the research we recommend that you meet with each student at least once a month, to guide them through:
+1. The literature search
+2. The development of the experiment
+3. The experiment programming
+4. Data collection
+5. Data analysis and interpretation
+6. Writing the thesis
+6. Preparing two presentations
+
+
 
 # Typical timeline for master in neuroscience
 
