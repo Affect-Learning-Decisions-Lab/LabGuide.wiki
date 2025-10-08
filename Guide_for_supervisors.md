@@ -14,9 +14,9 @@
 student and the deadline for submitting the first version of the thesis. This needs to be kept uptodate. 
 
 * During the research we recommend that you meet with each student at least once a month, to guide them through:
-  1. Literature search : A good approach to start it off is to hand your student 3 to 5 papers that are relevant for the project at the first meeting, ask them to read them and come back with 10 more relevant papers. This way you can check if they managed to identify the important papers (if they do, great, if not, give them the other important papers). You can ask them to prepare a presentation summarizing the literature, which should end with the identification of the research
+  1. **Literature search:** A good approach to start it off is to hand your student 3 to 5 papers that are relevant for the project at the first meeting, ask them to read them and come back with 10 more relevant papers. This way you can check if they managed to identify the important papers (if they do, great, if not, give them the other important papers). You can ask them to prepare a presentation summarizing the literature, which should end with the identification of the research
 question (theoretical hypotheses).
-  2. Planification of the experiment
+  2. **Planification of the experiment:** finalize the design and talk about what data will be collected, where and how it will be collected, and how it will be analyzed. Have them add the proposition for the experimental design and the operational hypotheses to their presentation
   3. Implementation and piloting
   4. Data collection
   5. Data analysis
