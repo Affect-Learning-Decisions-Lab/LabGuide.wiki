@@ -1,46 +1,55 @@
-# General principles
 
-* In the lab we supervise research projects of master students in psychology and neuroscience.
+# General Principles
 
-* Master students are usually closely supervised by a doctoral student, postdoc or senior researcher, with the PI in “second line” (being informed about the topic and the progress, ready to help and give input, but less directly involved in the day-to-day business).
+* In the lab, we supervise research projects of master's students in psychology and neuroscience.
 
-* Each member of the lab is expected to supervise a number master students dependent on their level of seniority. 
+* Master's students are usually closely supervised by a doctoral student, postdoc, or senior researcher, with the PI in a “second-line” role—being informed about the topic and progress, ready to help and give input, but less directly involved in the day-to-day work.
 
-# Typical timeline for master in psychology (affective)
+* Each member of the lab is expected to supervise a number of master's students depending on their level of seniority.
 
-* Around august we propose the topics for 5 to 7 students, typically we take two students for one project. We propose projects that can be done within 2 years, that means that we have a clear idea of experimental design you want to run. We Don’t expect too much creative input from the students (the exception are students who approach you for a recherche libre, i.e., come with their own research idea at the beginning of the semester).
+# Typical Timeline for Master's in Psychology (Affective)
 
-* When the semester starts we interview the best profiles for the proposed topic rapidly, if there is a fit between them and the research topic, then we assign them the topic. The orientation comitee needs to officially validate the attributions, once that is done we sign the research contracts and the master thesis officially starts. **The research contract** specifies the topic the responsibilities of the
-student and the deadline for submitting the first version of the thesis. This needs to be kept uptodate and resigned if there will be modifications in the timeline.
+* Around August, we propose topics for 5 to 7 students. Typically, we assign two students to one project. We propose projects that can be completed within two years, meaning we already have a clear idea of the experimental design. We don’t expect too much creative input from the students (except for those who approach us with a *recherche libre*, i.e., their own research idea at the beginning of the semester).
 
-* During the research we recommend that you meet with each student at least once a month.
+* When the semester starts, we quickly interview the best candidates for the proposed topics. If there is a good fit between the student and the topic, we assign it. The orientation committee must officially validate the assignments. Once validated, we sign the research contracts and the master's thesis officially begins.  
+**The research contract** specifies the topic, the student’s responsibilities, and the deadline for submitting the first version of the thesis. It must be kept up to date and re-signed if there are changes to the timeline.
 
-* During the first year we typically expect:
-  1. **Literature search:** A good approach to start it off is to hand your student 3 to 5 papers that are relevant for the project at the first meeting, ask them to read them and come back with 10 more relevant papers. This way you can check if they managed to identify the important papers (if they do, great, if not, give them the other important papers). You can ask them to prepare a presentation summarizing the literature, which should end with the identification of the research question (theoretical hypotheses).
-  2. **Planification of the experiment:** finalize the design and talk about what data will be collected, where and how it will be collected, and how it will be analyzed. Have them add the proposition for the experimental design and the operational hypotheses to their M1 presentation. The literature search, request question and planification of the experiment will be part of the **Rapport Intermediare** they will have to write and handle to us by February.
-  3. **Writing the ethical request:** This is really important and can take time, plan in advance the writing of the ethical request, that should be submitted in April of the first year at the latest. Without ethical approval the data cannot be collected. To know how to format the ethics request, please check the website of the CUREG (University Ethics Commission) since this changes regularly.
-  4. **Presentation:** Colloque M1: At the end of their first year, students have to present the underlying theory and the methodological details of their proposed experiment at the master’s colloquium (which usually takes place in June). It’s a 15 minutes presentation (introduction, theoretical background, theoretical hypothesis, operational hypothesis, experimental design, illustration of the experimental sequence, proposed analysis, sample size justification, expected results), followed by 15 minutes of questions from the audience. You are responsible for training all master students and amke sure their presentations are in the right format.
-  5. **The deliverables of the first year will be:** (a) the "Rapport intermediare"; (b) the submission of the ethic request and (c) the presentation at the M1 colloques.
+* During the research, we recommend meeting with each student at least once a month.
 
+* During the first year, we typically expect:
 
-* During the second year we typically expect:
+  1. **Literature search:** A good way to start is to give the student 3 to 5 relevant papers at the first meeting, ask them to read them, and come back with 10 more. This helps assess whether they can identify key literature. You can ask them to prepare a presentation summarizing the literature, ending with the identification of the research question (theoretical hypotheses).
 
-  6. **Programming the experiment:** Depending on the complexity of the task and the inclinations of the students you can either ask them to program the experiment (we use psychopy and limesurvey) or program the experiment for them. Make sure that the experiment is properly programmed, that the data is collected properly, and that it can be analyzed in a meaningful way. Proper piloting prevent resource waste.
+  2. **Experiment planning:** Finalize the design and discuss what data will be collected, where and how it will be collected, and how it will be analyzed. Have them include the proposed experimental design and operational hypotheses in their M1 presentation. The literature review, research question, and experiment planning will be part of the **Rapport Intermédiaire**, which must be submitted by February.
 
-  7. **Data collection:** provide excellent training to your students for the data collection, the proper documentation and collect with them the first 5 to 10 participants.
+  3. **Ethics request:** This is crucial and can take time. Plan ahead to submit the ethics request by April of the first year at the latest. Without ethical approval, data collection cannot begin. For formatting guidelines, consult the CUREG (University Ethics Commission) website, as requirements change regularly.
 
-  8. **Data analysis:** do the preprocessing for them and provide the complied database so that they can analyse them, we typically use Rstudio for data analysis and visualisation. Around June of the second year Jury, we also need to define the jury for each student, which will consist of you, me, and one member of the orientation affective from outside the lab. The jury will evaluate the thesis and ask questions at the colloque M2.
+  4. **Presentation:** *Colloque M1*: At the end of the first year, students present the theoretical background and methodological details of their proposed experiment at the master's colloquium (usually in June). It’s a 15-minute presentation (introduction, theoretical background, hypotheses, design, sequence illustration, analysis plan, sample size justification, expected results), followed by 15 minutes of questions. You are responsible for training your students and ensuring their presentations follow the correct format.
 
-  9. ** Writing the thesis:** The required structure for the thesis is well-defined and can be found on the website of the orientation affective. You should recommend to your student to write the respective parts of the thesis as soon as possible (intro. methods around the time of the colloque, results and discussion once the data has been analyzed). You are expected to give them (i) one round of
-feedback on each individual part, and (ii) one round of feedback on the complete manuscript. Then you send it to me, I will also give one
-round of feedback on the complete manuscript, before it is submitted to the jury. Note: The thesis has to be submitted to the jury three
-weeks before the colloque, so in order to allow for all those rounds of feedback, the first complete version should ideally be done in
-April/May of the second year.
+  5. **First-year deliverables:**  
+     (a) *Rapport Intermédiaire*  
+     (b) Submission of the ethics request  
+     (c) Presentation at the M1 colloquium
 
-  10. **The deliverables of the second year will be:** (a) the "Thesis Manuscript"; (b) the defense at the M2 colloques, typically in August.
+* During the second year, we typically expect:
 
+  6. **Experiment programming:** Depending on the task complexity and student skills, you can either have them program the experiment (we use PsychoPy and LimeSurvey) or do it for them. Ensure the experiment is well-programmed, data is collected properly, and analysis is feasible. Proper piloting prevents resource waste.
 
+  7. **Data collection:** Provide thorough training for data collection and documentation. Collect data with them for the first 5 to 10 participants.
 
-# Typical timeline for master in neuroscience
+  8. **Data analysis:** Preprocess the data and provide a compiled database for analysis. We typically use RStudio for analysis and visualization. Around June of the second year, we also need to define the jury for each student, which includes you, me, and one member of the affective orientation committee from outside the lab. The jury evaluates the thesis and asks questions at the *Colloque M2*.
 
-* interviews are in April, we propose topics but we do not have to accept students if there is not good fit. Compared with the psychology students, neuroscience students are expected to be directly involved in the lab, they are expected to come to the lab 3 to 4 days a week, spend a significant amount of time collecting experimental data and being automous in data preprocessing, analysis and interpretation. 
+  9. **Thesis writing:** The required structure is defined on the affective orientation website. Encourage students to write each section as early as possible (e.g., introduction and methods around the colloquium, results and discussion after data analysis). You are expected to give:  
+     (i) one round of feedback on each section, and  
+     (ii) one round of feedback on the full manuscript. Then send it to me, I will also give one round of feedback before submission to the jury.  
+     **Note:** The thesis must be submitted to the jury three weeks before the colloquium. To allow time for feedback, the first complete version should ideally be ready by April/May of the second year.
+
+  10. **Second-year deliverables:**  
+      (a) Thesis manuscript  
+      (b) Defense at the M2 colloquium (typically in August)
+
+# Typical Timeline for Master's in Neuroscience
+
+* Interviews take place in April. We propose topics but are not obliged to accept students if there is no good fit.
+
+* Compared to psychology students, neuroscience students are expected to be more directly involved in the lab. They should be present 3 to 4 days a week, spend significant time collecting data, and be autonomous in preprocessing, analysis, and interpretation.
