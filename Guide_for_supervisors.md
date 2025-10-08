@@ -25,15 +25,22 @@ student and the deadline for submitting the first version of the thesis. This ne
 
 * During the second year we typically expect:
 
-  4. **Programming the experiment:** Depending on the complexity of the task and the inclinations of the students you can either ask them to program the experiment (we use psychopy and limesurvey) or program the experiment for them. Make sure that the experiment is properly programmed, that the data is collected properly, and that it can be analyzed in a meaningful way. Proper piloting prevent resource waste.
-  4. **Data collection:** provide excellent training to your students for the data collection, the proper documentation and collect with them the first 5 to 10 participants.
-  5. **Data analysis:** do the preprocessing for them and provide the complied database so that they can analyse them, we typically use Rstudio for data analysis and visualisation.
-  6. ** Writing the thesis**
+  6. **Programming the experiment:** Depending on the complexity of the task and the inclinations of the students you can either ask them to program the experiment (we use psychopy and limesurvey) or program the experiment for them. Make sure that the experiment is properly programmed, that the data is collected properly, and that it can be analyzed in a meaningful way. Proper piloting prevent resource waste.
+
+  7. **Data collection:** provide excellent training to your students for the data collection, the proper documentation and collect with them the first 5 to 10 participants.
+
+  8. **Data analysis:** do the preprocessing for them and provide the complied database so that they can analyse them, we typically use Rstudio for data analysis and visualisation. Around June of the second year Jury, we also need to define the jury for each student, which will consist of you, me, and one member of the orientation affective from outside the lab. The jury will evaluate the thesis and ask questions at the colloque M2.
+
+  9. ** Writing the thesis:** The required structure for the thesis is well-defined and can be found on the website of the orientation affective. You should recommend to your student to write the respective parts of the thesis as soon as possible (intro. methods around the time of the colloque, results and discussion once the data has been analyzed). You are expected to give them (i) one round of
+feedback on each individual part, and (ii) one round of feedback on the complete manuscript. Then you send it to me, I will also give one
+round of feedback on the complete manuscript, before it is submitted to the jury. Note: The thesis has to be submitted to the jury three
+weeks before the colloque, so in order to allow for all those rounds of feedback, the first complete version should ideally be done in
+April/May of the second year.
+
+  10. **The deliverables of the second year will be:** (a) the "Thesis Manuscript"; (b) the defense at the M2 colloques, typically in August.
 
 
-* Around June of the second year Jury, we also need to define the jury for each student, which will consist of you, me, and one member of the
-orientation affective from outside the lab. The jury will evaluate the thesis and ask questions at the colloque M2.
 
 # Typical timeline for master in neuroscience
 
-* interviews are in April, we propose topics but we do not have to accept students if there is not good fit.
+* interviews are in April, we propose topics but we do not have to accept students if there is not good fit. Compared with the psychology students, neuroscience students are expected to be directly involved in the lab, they are expected to come to the lab 3 to 4 days a week, spend a significant amount of time collecting experimental data and being automous in data preprocessing, analysis and interpretation. 
