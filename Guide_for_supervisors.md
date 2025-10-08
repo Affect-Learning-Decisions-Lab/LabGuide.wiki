@@ -14,6 +14,7 @@
 student and the deadline for submitting the first version of the thesis. This needs to be kept uptodate. 
 
 * During the research we recommend that you meet with each student at least once a month, to guide them through:
+  1. Literature search
 
 (i) the literature search, 
 (ii) the development of the experiment, 
