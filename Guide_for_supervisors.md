@@ -15,8 +15,11 @@ student and the deadline for submitting the first version of the thesis. This ne
 
 * During the research we recommend that you meet with each student at least once a month, to guide them through:
   1. Literature search
+  2. Planification of the experiment
+  3.
 
-(i) the literature search, 
+
+
 (ii) the development of the experiment, 
 (iii) experiment programming, 
 (iv) data collection, 
