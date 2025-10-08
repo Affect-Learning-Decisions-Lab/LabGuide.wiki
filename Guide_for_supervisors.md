@@ -14,13 +14,14 @@
 student and the deadline for submitting the first version of the thesis. This needs to be kept uptodate. 
 
 * During the research we recommend that you meet with each student at least once a month, to guide them through:
-1. The literature search
-2. The development of the experiment
-3. The experiment programming
-4. Data collection
-5. Data analysis and interpretation
-6. Writing the thesis
-6. Preparing two presentations
+
+(i) the literature search, 
+(ii) the development of the experiment, 
+(iii) experiment programming, 
+(iv) data collection, 
+(v) data analysis and interpretation, 
+(vi) writing thethesis
+(vii) preparing two presentations.
 
 
 
