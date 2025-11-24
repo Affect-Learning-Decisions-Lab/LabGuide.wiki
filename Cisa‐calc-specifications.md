@@ -1,12 +1,12 @@
 ## Cisa-Calc 1 specifications (inxi output):
 
-### System:
+#### System:
 *   Host: cisa-calc Kernel: 6.1.0-18-amd64 arch: x86_64 bits: 64 Console: pty pts/1
 *   Distro: Debian GNU/Linux 12 (bookworm)
-### Machine:
+#### Machine:
 *   Type: Desktop System: Dell product: Precision T7610 v: 01 serial: 43JBF02
 *   Mobo: Dell model: 0NK70N v: A04 serial: /43JBF02/CN7220051L003O/ BIOS: Dell v: A09 date: 11/21/2014
-### CPU:
+#### CPU:
 *   Info: 2x 8-core model: Intel Xeon E5-2687W v2 bits: 64 type: MT MCP SMP cache: L2: 2x 2 MiB (4 MiB)
 *   Speed (MHz): avg: 1429 min/max: 1200/4000 cores: 1: 1200 2: 1200 3: 1200 4: 1200 5: 1200 6: 1200 7: 1200 8: 1200 9: 2600 10: 1200 11: 1246 12: 1200 13: 1200 14: 1200 15: 1200 16: 1200 17: 1200 18: 1200 19: 1200 20: 1200 21: 1200 22: 1200 23: 1200 24: 1200 25: 1200 26: 1200 27: 1200 28: 2600 29: 1200 30: 2600 31: 3000 32: 2500
 
