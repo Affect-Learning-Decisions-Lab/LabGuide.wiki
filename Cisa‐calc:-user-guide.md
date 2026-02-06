@@ -332,3 +332,13 @@ Apptainer is more convenient than Docker permission-wise and can run any Docker 
     apptainer run <container>_<version>.sif --version
     ```
 
+## Conn toolbox
+The CONN toolbox is installed on a shared directory:
+`/mnt/lv_share/local/external_toolboxes/conn`
+
+Add CONN to the MATLAB path:
+```matlab
+addpath('/mnt/lv_share/local/external_toolboxes/conn')
+rehash toolboxcache
+which conn
+ ```
