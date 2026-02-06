@@ -332,7 +332,7 @@ Apptainer is more convenient than Docker permission-wise and can run any Docker 
     apptainer run <container>_<version>.sif --version
     ```
 
-## Conn toolbox
+## CONN-toolbox
 The CONN toolbox is installed on a shared directory:
 `/mnt/lv_share/local/external_toolboxes/conn`
 
