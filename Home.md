@@ -12,7 +12,7 @@ New to the lab? Join the Discord server, read this guide, then jump to whichever
 
 ## Communication & Planning
 
-**Rapid communications:** We use *Discord* : [Join here](https://discord.gg/Kkc4jVdMxr)
+**Rapid communications:** We use *Discord* : [Join here](https://discord.gg/MHS3fb6fa6)
 
 **Planning and scheduling:** We use a shared calendar on Outlook. Add your meetings there, specifying your name. <br>
 **Please also add your vacations and the days you work from home.**
